@@ -2,7 +2,7 @@
 
 An LLM-powered web app that reviews a resume the way a recruiter and an applicant tracking system (ATS) would. It scores the resume, points out what to fix first, and rewrites weak bullet points. Paste in a job posting to get a match score and a list of missing keywords.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** (https://ai-resume-scanner-8eae45tvvmdxhix8vzzr8p.streamlit.app) 
 
 ## Features
 
